@@ -23,3 +23,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# 2026-12-02 .gitignore 5行ルール（虎の巻カード9）
+dist/
+*.log
